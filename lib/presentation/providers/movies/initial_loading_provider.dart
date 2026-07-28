@@ -1,4 +1,4 @@
-import 'package:cinema_culture/presentation/providers/movies/movies_providers.dart';
+import 'movies_providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 final initialLoadingProvider = Provider<bool>((ref) {
