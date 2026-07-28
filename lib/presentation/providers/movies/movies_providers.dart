@@ -1,5 +1,5 @@
 import 'package:cinema_culture/domain/entities/movie.dart';
-import 'package:cinema_culture/presentation/providers/movies/movies_repository_provider.dart';
+import 'movies_repository_provider.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 //Provider of nowPlaying | GET
@@ -29,7 +29,7 @@ final popularMoviesProvider =
 // Provider of Upcoming | GET
 final upComingMoviesProvider =
     StateNotifierProvider<MoviesNotifier, List<Movie>>((ref) {
-  final fetchMoreMovies = ref.watch(movieRepositoryProvider).getUpcoming;
+  final fetchMoreMovies = ref.watch(movieRepositoryProvider).getUpComing;
   final notifier = MoviesNotifier(
     fetchMoreMovies: fetchMoreMovies,
   );
